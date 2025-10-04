@@ -1,2 +1,2 @@
-# veonofficial00.github.io
+# veonofficial
 Official veon online store
